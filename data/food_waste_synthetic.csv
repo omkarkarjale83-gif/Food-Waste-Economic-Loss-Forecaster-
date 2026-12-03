@@ -1,0 +1,1601 @@
+country,year,food_type,waste_tonnes,economic_loss_million_usd
+USA,2015,Fruits,854.83,0.5823
+USA,2015,Vegetables,1092.8,0.5401
+USA,2015,Cereals,646.81,0.2088
+USA,2015,Dairy,493.94,0.5263
+USA,2015,Meat,520.22,1.9897
+USA,2015,Seafood,323.29,1.7706
+USA,2015,Bakery,509.84,0.3354
+USA,2015,Prepared Meals,349.09,0.5687
+USA,2016,Fruits,837.82,0.5064
+USA,2016,Vegetables,982.51,0.4421
+USA,2016,Cereals,791.39,0.2541
+USA,2016,Dairy,555.62,0.512
+USA,2016,Meat,496.13,1.9389
+USA,2016,Seafood,355.47,1.7135
+USA,2016,Bakery,471.3,0.2932
+USA,2016,Prepared Meals,421.38,0.6835
+USA,2017,Fruits,758.29,0.5162
+USA,2017,Vegetables,1209.98,0.6345
+USA,2017,Cereals,705.21,0.2232
+USA,2017,Dairy,657.1,0.6195
+USA,2017,Meat,432.9,1.5562
+USA,2017,Seafood,332.01,1.7894
+USA,2017,Bakery,414.71,0.3132
+USA,2017,Prepared Meals,377.27,0.6832
+USA,2018,Fruits,944.32,0.513
+USA,2018,Vegetables,1223.47,0.6357
+USA,2018,Cereals,908.31,0.3657
+USA,2018,Dairy,642.2,0.6945
+USA,2018,Meat,430.23,1.4076
+USA,2018,Seafood,337.05,1.5331
+USA,2018,Bakery,442.86,0.297
+USA,2018,Prepared Meals,466.18,0.8031
+USA,2019,Fruits,853.98,0.519
+USA,2019,Vegetables,890.62,0.4663
+USA,2019,Cereals,647.26,0.267
+USA,2019,Dairy,691.95,0.6042
+USA,2019,Meat,417.15,1.6439
+USA,2019,Seafood,450.42,2.3106
+USA,2019,Bakery,518.78,0.3258
+USA,2019,Prepared Meals,392.45,0.625
+USA,2020,Fruits,1082.25,0.6734
+USA,2020,Vegetables,978.98,0.4084
+USA,2020,Cereals,727.96,0.2483
+USA,2020,Dairy,687.86,0.6876
+USA,2020,Meat,606.31,2.1645
+USA,2020,Seafood,356.09,1.8186
+USA,2020,Bakery,521.79,0.3826
+USA,2020,Prepared Meals,465.52,0.8364
+USA,2021,Fruits,962.67,0.565
+USA,2021,Vegetables,858.78,0.3637
+USA,2021,Cereals,645.99,0.2421
+USA,2021,Dairy,588.77,0.5667
+USA,2021,Meat,616.4,2.0522
+USA,2021,Seafood,408.8,2.1127
+USA,2021,Bakery,425.25,0.2673
+USA,2021,Prepared Meals,388.34,0.628
+USA,2022,Fruits,1128.52,0.7397
+USA,2022,Vegetables,1127.1,0.6013
+USA,2022,Cereals,899.98,0.2935
+USA,2022,Dairy,742.81,0.7215
+USA,2022,Meat,600.79,2.4199
+USA,2022,Seafood,396.84,1.682
+USA,2022,Bakery,429.1,0.3022
+USA,2022,Prepared Meals,482.44,0.9624
+USA,2023,Fruits,780.3,0.4697
+USA,2023,Vegetables,1044.32,0.4595
+USA,2023,Cereals,686.84,0.2352
+USA,2023,Dairy,762.8,0.6935
+USA,2023,Meat,544.06,2.0779
+USA,2023,Seafood,408.44,2.238
+USA,2023,Bakery,575.9,0.3838
+USA,2023,Prepared Meals,431.52,0.7303
+USA,2024,Fruits,896.57,0.4632
+USA,2024,Vegetables,1137.77,0.5466
+USA,2024,Cereals,670.83,0.2255
+USA,2024,Dairy,760.8,0.6733
+USA,2024,Meat,467.59,1.678
+USA,2024,Seafood,520.7,2.3059
+USA,2024,Bakery,524.27,0.4071
+USA,2024,Prepared Meals,390.24,0.7505
+China,2015,Fruits,1022.88,0.4254
+China,2015,Vegetables,1264.09,0.4089
+China,2015,Cereals,752.5,0.1988
+China,2015,Dairy,668.38,0.3875
+China,2015,Meat,489.79,1.2075
+China,2015,Seafood,514.09,1.4065
+China,2015,Bakery,542.61,0.2391
+China,2015,Prepared Meals,507.87,0.5499
+China,2016,Fruits,1174.11,0.4537
+China,2016,Vegetables,1423.73,0.406
+China,2016,Cereals,851.21,0.1806
+China,2016,Dairy,850.73,0.6061
+China,2016,Meat,547.33,1.3766
+China,2016,Seafood,546.32,1.7772
+China,2016,Bakery,551.87,0.2444
+China,2016,Prepared Meals,405.89,0.5451
+China,2017,Fruits,1278.04,0.5316
+China,2017,Vegetables,1145.19,0.3499
+China,2017,Cereals,1000.97,0.2689
+China,2017,Dairy,848.11,0.5884
+China,2017,Meat,646.77,1.3586
+China,2017,Seafood,423.33,1.5166
+China,2017,Bakery,574.25,0.2351
+China,2017,Prepared Meals,411.55,0.5181
+China,2018,Fruits,892.17,0.3206
+China,2018,Vegetables,1260.09,0.4264
+China,2018,Cereals,983.35,0.2165
+China,2018,Dairy,804.54,0.4743
+China,2018,Meat,574.84,1.4816
+China,2018,Seafood,523.99,1.8524
+China,2018,Bakery,591.27,0.2896
+China,2018,Prepared Meals,414.05,0.4771
+China,2019,Fruits,1017.71,0.3758
+China,2019,Vegetables,1484.13,0.4597
+China,2019,Cereals,1082.78,0.2701
+China,2019,Dairy,837.1,0.5362
+China,2019,Meat,643.2,1.5402
+China,2019,Seafood,438.35,1.4963
+China,2019,Bakery,512.35,0.2108
+China,2019,Prepared Meals,528.25,0.5725
+China,2020,Fruits,1333.79,0.6062
+China,2020,Vegetables,1469.09,0.4518
+China,2020,Cereals,761.84,0.2063
+China,2020,Dairy,734.28,0.5357
+China,2020,Meat,746.83,1.9822
+China,2020,Seafood,462.56,1.4292
+China,2020,Bakery,646.64,0.2933
+China,2020,Prepared Meals,437.37,0.5338
+China,2021,Fruits,1344.52,0.5694
+China,2021,Vegetables,1307.65,0.3679
+China,2021,Cereals,997.89,0.2747
+China,2021,Dairy,653.32,0.4204
+China,2021,Meat,732.0,1.8837
+China,2021,Seafood,548.9,1.8632
+China,2021,Bakery,540.23,0.2433
+China,2021,Prepared Meals,571.76,0.7499
+China,2022,Fruits,1325.28,0.5958
+China,2022,Vegetables,1289.83,0.4129
+China,2022,Cereals,1077.9,0.2703
+China,2022,Dairy,832.64,0.5802
+China,2022,Meat,742.15,1.6946
+China,2022,Seafood,488.04,1.3715
+China,2022,Bakery,595.89,0.2462
+China,2022,Prepared Meals,506.53,0.6156
+China,2023,Fruits,1066.81,0.4384
+China,2023,Vegetables,1052.61,0.2901
+China,2023,Cereals,1097.43,0.2523
+China,2023,Dairy,661.6,0.4263
+China,2023,Meat,717.98,1.5763
+China,2023,Seafood,543.88,1.5239
+China,2023,Bakery,478.62,0.2319
+China,2023,Prepared Meals,526.83,0.6583
+China,2024,Fruits,1283.66,0.5868
+China,2024,Vegetables,1316.53,0.3989
+China,2024,Cereals,1096.83,0.2451
+China,2024,Dairy,765.64,0.428
+China,2024,Meat,529.83,1.4481
+China,2024,Seafood,593.51,2.0109
+China,2024,Bakery,567.16,0.2456
+China,2024,Prepared Meals,451.3,0.501
+India,2015,Fruits,734.18,0.1954
+India,2015,Vegetables,851.26,0.159
+India,2015,Cereals,709.17,0.114
+India,2015,Dairy,490.44,0.2027
+India,2015,Meat,387.14,0.5368
+India,2015,Seafood,301.56,0.6498
+India,2015,Bakery,290.07,0.077
+India,2015,Prepared Meals,261.89,0.1694
+India,2016,Fruits,830.6,0.2203
+India,2016,Vegetables,799.65,0.1406
+India,2016,Cereals,603.97,0.0899
+India,2016,Dairy,421.43,0.1652
+India,2016,Meat,387.6,0.6016
+India,2016,Seafood,340.66,0.5884
+India,2016,Bakery,345.36,0.1075
+India,2016,Prepared Meals,323.61,0.2687
+India,2017,Fruits,781.02,0.1755
+India,2017,Vegetables,675.83,0.1409
+India,2017,Cereals,496.09,0.0763
+India,2017,Dairy,575.81,0.2355
+India,2017,Meat,389.75,0.6098
+India,2017,Seafood,320.95,0.6507
+India,2017,Bakery,432.04,0.1252
+India,2017,Prepared Meals,386.61,0.3252
+India,2018,Fruits,651.36,0.1418
+India,2018,Vegetables,692.42,0.1185
+India,2018,Cereals,517.75,0.0819
+India,2018,Dairy,409.6,0.1549
+India,2018,Meat,468.84,0.6027
+India,2018,Seafood,371.06,0.6936
+India,2018,Bakery,314.17,0.0998
+India,2018,Prepared Meals,346.6,0.2894
+India,2019,Fruits,819.21,0.2234
+India,2019,Vegetables,759.46,0.1372
+India,2019,Cereals,686.55,0.1125
+India,2019,Dairy,597.14,0.2326
+India,2019,Meat,394.7,0.6412
+India,2019,Seafood,311.61,0.7038
+India,2019,Bakery,428.08,0.1257
+India,2019,Prepared Meals,366.2,0.2956
+India,2020,Fruits,635.98,0.1782
+India,2020,Vegetables,841.76,0.1848
+India,2020,Cereals,584.65,0.0981
+India,2020,Dairy,481.66,0.1644
+India,2020,Meat,488.1,0.6424
+India,2020,Seafood,311.72,0.7076
+India,2020,Bakery,446.13,0.1368
+India,2020,Prepared Meals,353.72,0.2612
+India,2021,Fruits,700.07,0.166
+India,2021,Vegetables,906.52,0.195
+India,2021,Cereals,710.18,0.1158
+India,2021,Dairy,425.6,0.17
+India,2021,Meat,348.96,0.5312
+India,2021,Seafood,331.27,0.7396
+India,2021,Bakery,358.84,0.0953
+India,2021,Prepared Meals,290.76,0.2352
+India,2022,Fruits,806.83,0.1776
+India,2022,Vegetables,713.6,0.1513
+India,2022,Cereals,532.29,0.0876
+India,2022,Dairy,555.97,0.1945
+India,2022,Meat,356.92,0.6135
+India,2022,Seafood,325.18,0.6251
+India,2022,Bakery,433.4,0.1475
+India,2022,Prepared Meals,408.96,0.33
+India,2023,Fruits,739.11,0.1617
+India,2023,Vegetables,959.78,0.1953
+India,2023,Cereals,628.36,0.1057
+India,2023,Dairy,437.78,0.1747
+India,2023,Meat,347.56,0.5164
+India,2023,Seafood,284.26,0.5035
+India,2023,Bakery,329.32,0.1032
+India,2023,Prepared Meals,379.61,0.2918
+India,2024,Fruits,929.89,0.2237
+India,2024,Vegetables,797.26,0.1771
+India,2024,Cereals,581.69,0.0994
+India,2024,Dairy,421.1,0.1922
+India,2024,Meat,356.33,0.5972
+India,2024,Seafood,352.66,0.8096
+India,2024,Bakery,325.5,0.0992
+India,2024,Prepared Meals,414.28,0.3129
+Brazil,2015,Fruits,567.95,0.2105
+Brazil,2015,Vegetables,589.09,0.1713
+Brazil,2015,Cereals,465.18,0.1094
+Brazil,2015,Dairy,294.54,0.1541
+Brazil,2015,Meat,354.05,0.8306
+Brazil,2015,Seafood,235.74,0.6839
+Brazil,2015,Bakery,245.96,0.0936
+Brazil,2015,Prepared Meals,236.52,0.2374
+Brazil,2016,Fruits,563.65,0.1723
+Brazil,2016,Vegetables,720.99,0.2313
+Brazil,2016,Cereals,490.53,0.1041
+Brazil,2016,Dairy,335.9,0.2058
+Brazil,2016,Meat,325.39,0.6142
+Brazil,2016,Seafood,282.24,0.8668
+Brazil,2016,Bakery,321.76,0.1443
+Brazil,2016,Prepared Meals,253.4,0.2595
+Brazil,2017,Fruits,646.14,0.251
+Brazil,2017,Vegetables,500.67,0.1203
+Brazil,2017,Cereals,436.32,0.1002
+Brazil,2017,Dairy,438.77,0.2199
+Brazil,2017,Meat,317.52,0.643
+Brazil,2017,Seafood,290.81,0.8979
+Brazil,2017,Bakery,312.67,0.1301
+Brazil,2017,Prepared Meals,236.46,0.2314
+Brazil,2018,Fruits,457.5,0.1776
+Brazil,2018,Vegetables,695.35,0.2239
+Brazil,2018,Cereals,555.58,0.1186
+Brazil,2018,Dairy,410.7,0.2607
+Brazil,2018,Meat,352.22,0.6836
+Brazil,2018,Seafood,242.31,0.603
+Brazil,2018,Bakery,328.61,0.1424
+Brazil,2018,Prepared Meals,220.37,0.2433
+Brazil,2019,Fruits,588.14,0.1971
+Brazil,2019,Vegetables,527.54,0.1553
+Brazil,2019,Cereals,471.8,0.1072
+Brazil,2019,Dairy,377.42,0.2337
+Brazil,2019,Meat,318.48,0.681
+Brazil,2019,Seafood,287.21,0.7809
+Brazil,2019,Bakery,239.69,0.0864
+Brazil,2019,Prepared Meals,275.07,0.2993
+Brazil,2020,Fruits,613.29,0.1962
+Brazil,2020,Vegetables,538.37,0.1288
+Brazil,2020,Cereals,444.26,0.0958
+Brazil,2020,Dairy,361.71,0.1988
+Brazil,2020,Meat,365.92,0.7335
+Brazil,2020,Seafood,253.41,0.7699
+Brazil,2020,Bakery,271.77,0.1183
+Brazil,2020,Prepared Meals,288.53,0.3438
+Brazil,2021,Fruits,491.59,0.1941
+Brazil,2021,Vegetables,633.99,0.1646
+Brazil,2021,Cereals,469.2,0.1127
+Brazil,2021,Dairy,380.47,0.2021
+Brazil,2021,Meat,334.97,0.6486
+Brazil,2021,Seafood,211.24,0.5256
+Brazil,2021,Bakery,243.62,0.0916
+Brazil,2021,Prepared Meals,217.65,0.2382
+Brazil,2022,Fruits,504.28,0.1683
+Brazil,2022,Vegetables,743.9,0.2067
+Brazil,2022,Cereals,513.77,0.0973
+Brazil,2022,Dairy,337.79,0.1631
+Brazil,2022,Meat,278.49,0.546
+Brazil,2022,Seafood,223.62,0.5489
+Brazil,2022,Bakery,245.06,0.1017
+Brazil,2022,Prepared Meals,226.63,0.2283
+Brazil,2023,Fruits,584.0,0.2161
+Brazil,2023,Vegetables,528.59,0.1613
+Brazil,2023,Cereals,510.86,0.0938
+Brazil,2023,Dairy,446.9,0.2819
+Brazil,2023,Meat,267.12,0.5234
+Brazil,2023,Seafood,290.95,0.8753
+Brazil,2023,Bakery,254.8,0.0977
+Brazil,2023,Prepared Meals,245.77,0.2569
+Brazil,2024,Fruits,616.44,0.2073
+Brazil,2024,Vegetables,644.2,0.1938
+Brazil,2024,Cereals,399.6,0.0777
+Brazil,2024,Dairy,425.89,0.2668
+Brazil,2024,Meat,328.53,0.6966
+Brazil,2024,Seafood,220.49,0.6076
+Brazil,2024,Bakery,298.14,0.1155
+Brazil,2024,Prepared Meals,237.45,0.2401
+Germany,2015,Fruits,290.89,0.179
+Germany,2015,Vegetables,353.83,0.1745
+Germany,2015,Cereals,254.37,0.1108
+Germany,2015,Dairy,248.98,0.2729
+Germany,2015,Meat,223.13,0.8698
+Germany,2015,Seafood,133.56,0.7023
+Germany,2015,Bakery,186.25,0.156
+Germany,2015,Prepared Meals,155.63,0.2696
+Germany,2016,Fruits,332.15,0.207
+Germany,2016,Vegetables,427.58,0.2271
+Germany,2016,Cereals,285.56,0.1276
+Germany,2016,Dairy,252.66,0.242
+Germany,2016,Meat,169.82,0.5933
+Germany,2016,Seafood,145.18,0.6781
+Germany,2016,Bakery,159.01,0.116
+Germany,2016,Prepared Meals,140.49,0.3066
+Germany,2017,Fruits,305.54,0.2001
+Germany,2017,Vegetables,393.38,0.2342
+Germany,2017,Cereals,258.51,0.0977
+Germany,2017,Dairy,290.77,0.3356
+Germany,2017,Meat,229.87,0.8314
+Germany,2017,Seafood,141.72,0.7742
+Germany,2017,Bakery,215.13,0.1707
+Germany,2017,Prepared Meals,167.87,0.3057
+Germany,2018,Fruits,410.77,0.2419
+Germany,2018,Vegetables,382.94,0.1947
+Germany,2018,Cereals,309.94,0.1115
+Germany,2018,Dairy,209.12,0.2247
+Germany,2018,Meat,188.58,0.7534
+Germany,2018,Seafood,142.02,0.7343
+Germany,2018,Bakery,187.82,0.1268
+Germany,2018,Prepared Meals,154.03,0.2674
+Germany,2019,Fruits,309.01,0.2304
+Germany,2019,Vegetables,386.44,0.2196
+Germany,2019,Cereals,281.38,0.1157
+Germany,2019,Dairy,275.58,0.2948
+Germany,2019,Meat,205.64,0.7808
+Germany,2019,Seafood,156.34,0.9177
+Germany,2019,Bakery,211.96,0.1884
+Germany,2019,Prepared Meals,141.39,0.2948
+Germany,2020,Fruits,444.28,0.2612
+Germany,2020,Vegetables,347.17,0.1936
+Germany,2020,Cereals,324.38,0.1395
+Germany,2020,Dairy,215.69,0.2442
+Germany,2020,Meat,184.94,0.6485
+Germany,2020,Seafood,145.44,0.8277
+Germany,2020,Bakery,201.49,0.1582
+Germany,2020,Prepared Meals,158.51,0.3441
+Germany,2021,Fruits,365.18,0.2599
+Germany,2021,Vegetables,413.68,0.2072
+Germany,2021,Cereals,313.25,0.1149
+Germany,2021,Dairy,279.6,0.291
+Germany,2021,Meat,189.29,0.8267
+Germany,2021,Seafood,161.72,0.8519
+Germany,2021,Bakery,221.82,0.1795
+Germany,2021,Prepared Meals,143.61,0.317
+Germany,2022,Fruits,404.88,0.2501
+Germany,2022,Vegetables,366.24,0.2072
+Germany,2022,Cereals,336.42,0.1325
+Germany,2022,Dairy,297.26,0.3359
+Germany,2022,Meat,184.18,0.6777
+Germany,2022,Seafood,153.98,0.8593
+Germany,2022,Bakery,156.66,0.1248
+Germany,2022,Prepared Meals,189.17,0.4106
+Germany,2023,Fruits,364.24,0.2596
+Germany,2023,Vegetables,364.72,0.2094
+Germany,2023,Cereals,275.72,0.1042
+Germany,2023,Dairy,290.02,0.2699
+Germany,2023,Meat,192.61,0.8013
+Germany,2023,Seafood,188.01,1.019
+Germany,2023,Bakery,209.48,0.1655
+Germany,2023,Prepared Meals,155.64,0.2895
+Germany,2024,Fruits,342.42,0.2498
+Germany,2024,Vegetables,450.54,0.2273
+Germany,2024,Cereals,322.03,0.1424
+Germany,2024,Dairy,225.33,0.2404
+Germany,2024,Meat,218.51,0.8807
+Germany,2024,Seafood,140.78,0.8138
+Germany,2024,Bakery,230.11,0.183
+Germany,2024,Prepared Meals,188.12,0.4133
+France,2015,Fruits,350.86,0.22
+France,2015,Vegetables,370.99,0.2144
+France,2015,Cereals,261.81,0.1178
+France,2015,Dairy,253.53,0.3202
+France,2015,Meat,176.46,0.6551
+France,2015,Seafood,171.93,1.0607
+France,2015,Bakery,137.68,0.1303
+France,2015,Prepared Meals,165.31,0.3491
+France,2016,Fruits,339.19,0.2302
+France,2016,Vegetables,298.84,0.1591
+France,2016,Cereals,305.74,0.1093
+France,2016,Dairy,203.63,0.2211
+France,2016,Meat,184.52,0.8726
+France,2016,Seafood,136.5,0.7293
+France,2016,Bakery,179.16,0.1483
+France,2016,Prepared Meals,129.42,0.2679
+France,2017,Fruits,283.0,0.1789
+France,2017,Vegetables,366.96,0.2005
+France,2017,Cereals,321.1,0.1293
+France,2017,Dairy,227.42,0.2648
+France,2017,Meat,147.84,0.6514
+France,2017,Seafood,127.96,0.8157
+France,2017,Bakery,142.02,0.1162
+France,2017,Prepared Meals,122.52,0.2956
+France,2018,Fruits,334.01,0.2405
+France,2018,Vegetables,306.59,0.1846
+France,2018,Cereals,245.83,0.1156
+France,2018,Dairy,196.24,0.1994
+France,2018,Meat,151.03,0.629
+France,2018,Seafood,152.17,0.7411
+France,2018,Bakery,185.25,0.1534
+France,2018,Prepared Meals,149.77,0.3089
+France,2019,Fruits,323.58,0.2306
+France,2019,Vegetables,322.77,0.1635
+France,2019,Cereals,321.44,0.1531
+France,2019,Dairy,213.26,0.2224
+France,2019,Meat,197.98,0.8088
+France,2019,Seafood,121.33,0.6094
+France,2019,Bakery,183.03,0.1611
+France,2019,Prepared Meals,121.43,0.2337
+France,2020,Fruits,303.6,0.2235
+France,2020,Vegetables,305.38,0.1507
+France,2020,Cereals,317.51,0.1205
+France,2020,Dairy,240.66,0.2484
+France,2020,Meat,158.72,0.6153
+France,2020,Seafood,164.64,1.0204
+France,2020,Bakery,192.57,0.1568
+France,2020,Prepared Meals,161.37,0.3089
+France,2021,Fruits,315.02,0.2467
+France,2021,Vegetables,307.26,0.1507
+France,2021,Cereals,252.76,0.0911
+France,2021,Dairy,199.78,0.2293
+France,2021,Meat,184.8,0.8676
+France,2021,Seafood,172.02,0.9176
+France,2021,Bakery,155.2,0.1257
+France,2021,Prepared Meals,158.15,0.309
+France,2022,Fruits,363.9,0.2478
+France,2022,Vegetables,393.22,0.216
+France,2022,Cereals,265.15,0.1263
+France,2022,Dairy,255.49,0.2553
+France,2022,Meat,220.99,0.9246
+France,2022,Seafood,178.4,1.0889
+France,2022,Bakery,168.15,0.121
+France,2022,Prepared Meals,139.82,0.2973
+France,2023,Fruits,368.6,0.2393
+France,2023,Vegetables,332.71,0.205
+France,2023,Cereals,348.1,0.1473
+France,2023,Dairy,202.64,0.2115
+France,2023,Meat,156.95,0.7411
+France,2023,Seafood,131.74,0.7547
+France,2023,Bakery,159.15,0.1359
+France,2023,Prepared Meals,164.94,0.3806
+France,2024,Fruits,311.69,0.1862
+France,2024,Vegetables,335.41,0.2104
+France,2024,Cereals,338.31,0.1462
+France,2024,Dairy,244.91,0.2879
+France,2024,Meat,170.72,0.8062
+France,2024,Seafood,151.86,0.8206
+France,2024,Bakery,177.92,0.1291
+France,2024,Prepared Meals,136.01,0.306
+UK,2015,Fruits,254.93,0.1708
+UK,2015,Vegetables,305.37,0.1535
+UK,2015,Cereals,233.45,0.0871
+UK,2015,Dairy,221.87,0.2167
+UK,2015,Meat,174.52,0.6757
+UK,2015,Seafood,144.9,0.8522
+UK,2015,Bakery,167.23,0.1193
+UK,2015,Prepared Meals,110.5,0.2001
+UK,2016,Fruits,320.81,0.1805
+UK,2016,Vegetables,342.9,0.1835
+UK,2016,Cereals,240.47,0.1014
+UK,2016,Dairy,173.62,0.1575
+UK,2016,Meat,187.37,0.7298
+UK,2016,Seafood,147.71,0.7531
+UK,2016,Bakery,138.85,0.1187
+UK,2016,Prepared Meals,153.81,0.3175
+UK,2017,Fruits,283.67,0.1894
+UK,2017,Vegetables,327.51,0.1494
+UK,2017,Cereals,303.52,0.1055
+UK,2017,Dairy,245.55,0.2512
+UK,2017,Meat,151.56,0.5985
+UK,2017,Seafood,159.41,0.8867
+UK,2017,Bakery,175.2,0.1432
+UK,2017,Prepared Meals,149.39,0.3218
+UK,2018,Fruits,283.62,0.1838
+UK,2018,Vegetables,311.15,0.1855
+UK,2018,Cereals,309.3,0.104
+UK,2018,Dairy,227.4,0.2667
+UK,2018,Meat,152.73,0.6078
+UK,2018,Seafood,163.36,0.7307
+UK,2018,Bakery,170.03,0.1246
+UK,2018,Prepared Meals,163.86,0.3647
+UK,2019,Fruits,374.79,0.2417
+UK,2019,Vegetables,404.81,0.2323
+UK,2019,Cereals,246.01,0.1054
+UK,2019,Dairy,172.87,0.185
+UK,2019,Meat,157.71,0.545
+UK,2019,Seafood,117.51,0.647
+UK,2019,Bakery,148.93,0.124
+UK,2019,Prepared Meals,116.85,0.2152
+UK,2020,Fruits,326.38,0.2306
+UK,2020,Vegetables,331.12,0.1787
+UK,2020,Cereals,309.09,0.1247
+UK,2020,Dairy,191.32,0.1706
+UK,2020,Meat,204.93,0.6844
+UK,2020,Seafood,164.2,0.8613
+UK,2020,Bakery,188.86,0.1605
+UK,2020,Prepared Meals,171.24,0.319
+UK,2021,Fruits,359.03,0.2265
+UK,2021,Vegetables,357.5,0.193
+UK,2021,Cereals,310.7,0.1388
+UK,2021,Dairy,239.44,0.2429
+UK,2021,Meat,174.53,0.7292
+UK,2021,Seafood,129.1,0.5929
+UK,2021,Bakery,152.75,0.1115
+UK,2021,Prepared Meals,132.41,0.2376
+UK,2022,Fruits,267.45,0.1487
+UK,2022,Vegetables,434.77,0.2212
+UK,2022,Cereals,260.23,0.107
+UK,2022,Dairy,193.68,0.2286
+UK,2022,Meat,202.73,0.6933
+UK,2022,Seafood,140.72,0.815
+UK,2022,Bakery,192.83,0.1489
+UK,2022,Prepared Meals,152.12,0.267
+UK,2023,Fruits,395.41,0.2363
+UK,2023,Vegetables,432.23,0.2348
+UK,2023,Cereals,287.27,0.1125
+UK,2023,Dairy,196.58,0.1846
+UK,2023,Meat,163.07,0.5762
+UK,2023,Seafood,163.31,0.811
+UK,2023,Bakery,136.02,0.121
+UK,2023,Prepared Meals,169.43,0.3728
+UK,2024,Fruits,399.57,0.2343
+UK,2024,Vegetables,355.22,0.199
+UK,2024,Cereals,299.74,0.1048
+UK,2024,Dairy,250.45,0.2389
+UK,2024,Meat,164.83,0.65
+UK,2024,Seafood,153.75,0.8187
+UK,2024,Bakery,139.52,0.1211
+UK,2024,Prepared Meals,134.34,0.2328
+Japan,2015,Fruits,519.97,0.4433
+Japan,2015,Vegetables,572.43,0.3753
+Japan,2015,Cereals,398.29,0.182
+Japan,2015,Dairy,250.44,0.2923
+Japan,2015,Meat,237.27,0.9908
+Japan,2015,Seafood,217.87,1.3056
+Japan,2015,Bakery,187.29,0.1544
+Japan,2015,Prepared Meals,214.66,0.4216
+Japan,2016,Fruits,518.35,0.3882
+Japan,2016,Vegetables,501.08,0.309
+Japan,2016,Cereals,427.94,0.1838
+Japan,2016,Dairy,324.58,0.3972
+Japan,2016,Meat,228.97,1.1474
+Japan,2016,Seafood,226.03,1.4207
+Japan,2016,Bakery,259.12,0.2589
+Japan,2016,Prepared Meals,218.84,0.5422
+Japan,2017,Fruits,495.26,0.3915
+Japan,2017,Vegetables,534.2,0.3448
+Japan,2017,Cereals,330.27,0.1656
+Japan,2017,Dairy,351.51,0.3622
+Japan,2017,Meat,288.23,1.1526
+Japan,2017,Seafood,190.55,1.2268
+Japan,2017,Bakery,198.36,0.1956
+Japan,2017,Prepared Meals,231.1,0.5211
+Japan,2018,Fruits,371.98,0.2612
+Japan,2018,Vegetables,539.09,0.3701
+Japan,2018,Cereals,406.62,0.1698
+Japan,2018,Dairy,325.56,0.3954
+Japan,2018,Meat,286.32,1.1365
+Japan,2018,Seafood,227.51,1.382
+Japan,2018,Bakery,274.67,0.2355
+Japan,2018,Prepared Meals,216.93,0.5513
+Japan,2019,Fruits,393.59,0.3339
+Japan,2019,Vegetables,559.08,0.292
+Japan,2019,Cereals,358.95,0.1716
+Japan,2019,Dairy,258.01,0.3172
+Japan,2019,Meat,243.97,1.1377
+Japan,2019,Seafood,170.21,1.1351
+Japan,2019,Bakery,278.32,0.2857
+Japan,2019,Prepared Meals,228.77,0.4576
+Japan,2020,Fruits,521.31,0.3352
+Japan,2020,Vegetables,424.65,0.2413
+Japan,2020,Cereals,391.96,0.1907
+Japan,2020,Dairy,338.1,0.3991
+Japan,2020,Meat,238.73,1.2345
+Japan,2020,Seafood,203.8,1.205
+Japan,2020,Bakery,204.46,0.2003
+Japan,2020,Prepared Meals,226.27,0.4665
+Japan,2021,Fruits,397.32,0.3141
+Japan,2021,Vegetables,562.76,0.3147
+Japan,2021,Cereals,469.19,0.189
+Japan,2021,Dairy,309.39,0.4207
+Japan,2021,Meat,256.49,1.2022
+Japan,2021,Seafood,203.32,1.1373
+Japan,2021,Bakery,284.67,0.2492
+Japan,2021,Prepared Meals,245.42,0.5075
+Japan,2022,Fruits,426.24,0.2747
+Japan,2022,Vegetables,567.46,0.327
+Japan,2022,Cereals,459.73,0.2052
+Japan,2022,Dairy,381.12,0.4142
+Japan,2022,Meat,306.94,1.4959
+Japan,2022,Seafood,237.19,1.5703
+Japan,2022,Bakery,265.89,0.2484
+Japan,2022,Prepared Meals,182.43,0.3529
+Japan,2023,Fruits,567.81,0.4408
+Japan,2023,Vegetables,604.05,0.3604
+Japan,2023,Cereals,343.0,0.137
+Japan,2023,Dairy,348.05,0.4089
+Japan,2023,Meat,237.66,1.0668
+Japan,2023,Seafood,178.35,1.0964
+Japan,2023,Bakery,220.55,0.2162
+Japan,2023,Prepared Meals,199.62,0.4431
+Japan,2024,Fruits,394.68,0.258
+Japan,2024,Vegetables,521.56,0.3111
+Japan,2024,Cereals,425.1,0.1793
+Japan,2024,Dairy,352.5,0.4687
+Japan,2024,Meat,303.0,1.1752
+Japan,2024,Seafood,216.3,1.144
+Japan,2024,Bakery,219.94,0.2269
+Japan,2024,Prepared Meals,186.83,0.4202
+Australia,2015,Fruits,226.21,0.144
+Australia,2015,Vegetables,245.73,0.1006
+Australia,2015,Cereals,167.51,0.0606
+Australia,2015,Dairy,120.26,0.1103
+Australia,2015,Meat,97.59,0.3069
+Australia,2015,Seafood,92.04,0.3931
+Australia,2015,Bakery,110.92,0.0844
+Australia,2015,Prepared Meals,107.54,0.1762
+Australia,2016,Fruits,189.14,0.1
+Australia,2016,Vegetables,255.63,0.1303
+Australia,2016,Cereals,147.74,0.0601
+Australia,2016,Dairy,119.38,0.116
+Australia,2016,Meat,131.34,0.5254
+Australia,2016,Seafood,105.26,0.551
+Australia,2016,Bakery,102.07,0.0804
+Australia,2016,Prepared Meals,80.68,0.1624
+Australia,2017,Fruits,224.51,0.1475
+Australia,2017,Vegetables,240.13,0.1202
+Australia,2017,Cereals,185.54,0.0714
+Australia,2017,Dairy,122.3,0.1019
+Australia,2017,Meat,110.02,0.3556
+Australia,2017,Seafood,112.48,0.4944
+Australia,2017,Bakery,131.13,0.0898
+Australia,2017,Prepared Meals,85.47,0.1672
+Australia,2018,Fruits,236.6,0.1419
+Australia,2018,Vegetables,252.67,0.1293
+Australia,2018,Cereals,165.26,0.0684
+Australia,2018,Dairy,176.49,0.1771
+Australia,2018,Meat,108.75,0.4127
+Australia,2018,Seafood,81.96,0.338
+Australia,2018,Bakery,100.46,0.0715
+Australia,2018,Prepared Meals,113.45,0.2181
+Australia,2019,Fruits,246.45,0.1446
+Australia,2019,Vegetables,234.22,0.1081
+Australia,2019,Cereals,223.72,0.0694
+Australia,2019,Dairy,171.75,0.1688
+Australia,2019,Meat,121.74,0.4679
+Australia,2019,Seafood,99.31,0.5301
+Australia,2019,Bakery,130.32,0.0916
+Australia,2019,Prepared Meals,90.93,0.1682
+Australia,2020,Fruits,264.21,0.1448
+Australia,2020,Vegetables,264.4,0.1319
+Australia,2020,Cereals,206.62,0.0662
+Australia,2020,Dairy,164.25,0.177
+Australia,2020,Meat,109.86,0.3643
+Australia,2020,Seafood,119.81,0.52
+Australia,2020,Bakery,129.47,0.093
+Australia,2020,Prepared Meals,90.61,0.1812
+Australia,2021,Fruits,223.95,0.135
+Australia,2021,Vegetables,240.08,0.1184
+Australia,2021,Cereals,165.12,0.0575
+Australia,2021,Dairy,181.3,0.1614
+Australia,2021,Meat,135.17,0.4611
+Australia,2021,Seafood,112.89,0.4819
+Australia,2021,Bakery,135.99,0.0966
+Australia,2021,Prepared Meals,91.02,0.1429
+Australia,2022,Fruits,200.59,0.1211
+Australia,2022,Vegetables,240.06,0.1266
+Australia,2022,Cereals,187.28,0.0623
+Australia,2022,Dairy,161.3,0.1645
+Australia,2022,Meat,111.3,0.3607
+Australia,2022,Seafood,83.68,0.4302
+Australia,2022,Bakery,123.13,0.088
+Australia,2022,Prepared Meals,116.86,0.2296
+Australia,2023,Fruits,241.24,0.1607
+Australia,2023,Vegetables,228.7,0.097
+Australia,2023,Cereals,176.5,0.0551
+Australia,2023,Dairy,157.46,0.171
+Australia,2023,Meat,105.72,0.3374
+Australia,2023,Seafood,101.7,0.5517
+Australia,2023,Bakery,108.06,0.078
+Australia,2023,Prepared Meals,84.67,0.1363
+Australia,2024,Fruits,281.27,0.1923
+Australia,2024,Vegetables,209.8,0.1144
+Australia,2024,Cereals,207.12,0.0828
+Australia,2024,Dairy,154.12,0.1486
+Australia,2024,Meat,130.22,0.4922
+Australia,2024,Seafood,89.56,0.3693
+Australia,2024,Bakery,108.68,0.0831
+Australia,2024,Prepared Meals,92.16,0.1745
+Canada,2015,Fruits,320.75,0.1549
+Canada,2015,Vegetables,320.71,0.1387
+Canada,2015,Cereals,258.13,0.0769
+Canada,2015,Dairy,193.87,0.1879
+Canada,2015,Meat,176.68,0.6151
+Canada,2015,Seafood,119.86,0.546
+Canada,2015,Bakery,154.92,0.1044
+Canada,2015,Prepared Meals,97.46,0.1816
+Canada,2016,Fruits,293.37,0.1699
+Canada,2016,Vegetables,268.54,0.1238
+Canada,2016,Cereals,217.6,0.0751
+Canada,2016,Dairy,153.19,0.1412
+Canada,2016,Meat,181.76,0.5185
+Canada,2016,Seafood,144.33,0.6173
+Canada,2016,Bakery,156.57,0.1121
+Canada,2016,Prepared Meals,124.45,0.22
+Canada,2017,Fruits,317.1,0.1694
+Canada,2017,Vegetables,284.83,0.1316
+Canada,2017,Cereals,257.76,0.0918
+Canada,2017,Dairy,205.47,0.1773
+Canada,2017,Meat,172.45,0.5042
+Canada,2017,Seafood,124.58,0.4669
+Canada,2017,Bakery,128.04,0.0811
+Canada,2017,Prepared Meals,117.32,0.2049
+Canada,2018,Fruits,265.7,0.1439
+Canada,2018,Vegetables,276.56,0.1171
+Canada,2018,Cereals,206.47,0.0594
+Canada,2018,Dairy,193.07,0.1785
+Canada,2018,Meat,161.88,0.5284
+Canada,2018,Seafood,117.66,0.5741
+Canada,2018,Bakery,140.11,0.0919
+Canada,2018,Prepared Meals,100.15,0.1574
+Canada,2019,Fruits,267.34,0.1426
+Canada,2019,Vegetables,322.01,0.1431
+Canada,2019,Cereals,244.1,0.087
+Canada,2019,Dairy,210.64,0.1975
+Canada,2019,Meat,184.42,0.5206
+Canada,2019,Seafood,109.61,0.411
+Canada,2019,Bakery,148.68,0.1098
+Canada,2019,Prepared Meals,111.99,0.2085
+Canada,2020,Fruits,233.63,0.1452
+Canada,2020,Vegetables,296.3,0.1148
+Canada,2020,Cereals,234.91,0.0719
+Canada,2020,Dairy,172.74,0.1432
+Canada,2020,Meat,176.59,0.5896
+Canada,2020,Seafood,116.49,0.5295
+Canada,2020,Bakery,154.01,0.0947
+Canada,2020,Prepared Meals,121.64,0.1779
+Canada,2021,Fruits,249.7,0.1448
+Canada,2021,Vegetables,277.48,0.123
+Canada,2021,Cereals,258.44,0.0752
+Canada,2021,Dairy,195.94,0.1598
+Canada,2021,Meat,188.44,0.6188
+Canada,2021,Seafood,142.77,0.6376
+Canada,2021,Bakery,116.96,0.0803
+Canada,2021,Prepared Meals,150.17,0.2553
+Canada,2022,Fruits,325.79,0.1998
+Canada,2022,Vegetables,286.09,0.115
+Canada,2022,Cereals,251.44,0.0808
+Canada,2022,Dairy,218.78,0.2156
+Canada,2022,Meat,151.09,0.4592
+Canada,2022,Seafood,142.81,0.5859
+Canada,2022,Bakery,163.09,0.1052
+Canada,2022,Prepared Meals,137.01,0.1986
+Canada,2023,Fruits,306.05,0.1659
+Canada,2023,Vegetables,335.22,0.1328
+Canada,2023,Cereals,266.02,0.0973
+Canada,2023,Dairy,172.37,0.1333
+Canada,2023,Meat,131.13,0.4512
+Canada,2023,Seafood,135.15,0.603
+Canada,2023,Bakery,130.17,0.0831
+Canada,2023,Prepared Meals,134.5,0.2217
+Canada,2024,Fruits,351.72,0.1723
+Canada,2024,Vegetables,352.52,0.1507
+Canada,2024,Cereals,238.21,0.0837
+Canada,2024,Dairy,211.3,0.2134
+Canada,2024,Meat,139.2,0.4048
+Canada,2024,Seafood,142.54,0.6419
+Canada,2024,Bakery,133.86,0.0772
+Canada,2024,Prepared Meals,109.12,0.2013
+Mexico,2015,Fruits,315.63,0.0897
+Mexico,2015,Vegetables,356.27,0.0818
+Mexico,2015,Cereals,248.33,0.045
+Mexico,2015,Dairy,198.49,0.1039
+Mexico,2015,Meat,178.7,0.3255
+Mexico,2015,Seafood,184.33,0.4624
+Mexico,2015,Bakery,182.37,0.0622
+Mexico,2015,Prepared Meals,149.31,0.1412
+Mexico,2016,Fruits,435.47,0.137
+Mexico,2016,Vegetables,413.34,0.1061
+Mexico,2016,Cereals,298.78,0.0467
+Mexico,2016,Dairy,248.44,0.1356
+Mexico,2016,Meat,175.76,0.3344
+Mexico,2016,Seafood,142.27,0.3451
+Mexico,2016,Bakery,152.47,0.0541
+Mexico,2016,Prepared Meals,178.16,0.153
+Mexico,2017,Fruits,391.42,0.1278
+Mexico,2017,Vegetables,477.72,0.1055
+Mexico,2017,Cereals,293.68,0.0473
+Mexico,2017,Dairy,293.02,0.1587
+Mexico,2017,Meat,207.26,0.4113
+Mexico,2017,Seafood,164.57,0.4096
+Mexico,2017,Bakery,153.43,0.0595
+Mexico,2017,Prepared Meals,138.9,0.1372
+Mexico,2018,Fruits,412.63,0.1315
+Mexico,2018,Vegetables,335.56,0.0758
+Mexico,2018,Cereals,279.72,0.0482
+Mexico,2018,Dairy,206.43,0.1121
+Mexico,2018,Meat,210.43,0.3567
+Mexico,2018,Seafood,158.01,0.3732
+Mexico,2018,Bakery,192.86,0.0698
+Mexico,2018,Prepared Meals,192.45,0.173
+Mexico,2019,Fruits,448.11,0.1486
+Mexico,2019,Vegetables,367.5,0.0996
+Mexico,2019,Cereals,264.12,0.0521
+Mexico,2019,Dairy,237.68,0.127
+Mexico,2019,Meat,238.62,0.4689
+Mexico,2019,Seafood,185.7,0.4196
+Mexico,2019,Bakery,155.82,0.0545
+Mexico,2019,Prepared Meals,144.67,0.1378
+Mexico,2020,Fruits,354.73,0.1216
+Mexico,2020,Vegetables,443.68,0.1168
+Mexico,2020,Cereals,268.7,0.0536
+Mexico,2020,Dairy,294.61,0.1409
+Mexico,2020,Meat,218.93,0.4254
+Mexico,2020,Seafood,146.15,0.351
+Mexico,2020,Bakery,181.34,0.0584
+Mexico,2020,Prepared Meals,159.1,0.1246
+Mexico,2021,Fruits,309.22,0.0826
+Mexico,2021,Vegetables,502.54,0.1224
+Mexico,2021,Cereals,377.25,0.0665
+Mexico,2021,Dairy,235.25,0.1131
+Mexico,2021,Meat,206.87,0.3283
+Mexico,2021,Seafood,179.15,0.3933
+Mexico,2021,Bakery,199.93,0.0752
+Mexico,2021,Prepared Meals,145.99,0.1141
+Mexico,2022,Fruits,428.46,0.127
+Mexico,2022,Vegetables,352.36,0.0971
+Mexico,2022,Cereals,264.22,0.0503
+Mexico,2022,Dairy,306.48,0.1356
+Mexico,2022,Meat,183.38,0.2926
+Mexico,2022,Seafood,157.73,0.3332
+Mexico,2022,Bakery,207.4,0.0649
+Mexico,2022,Prepared Meals,171.85,0.1777
+Mexico,2023,Fruits,437.63,0.1358
+Mexico,2023,Vegetables,398.52,0.0992
+Mexico,2023,Cereals,327.5,0.0576
+Mexico,2023,Dairy,220.91,0.1183
+Mexico,2023,Meat,211.66,0.3461
+Mexico,2023,Seafood,163.66,0.3827
+Mexico,2023,Bakery,219.87,0.0847
+Mexico,2023,Prepared Meals,191.41,0.147
+Mexico,2024,Fruits,379.24,0.1131
+Mexico,2024,Vegetables,352.15,0.0784
+Mexico,2024,Cereals,361.05,0.0579
+Mexico,2024,Dairy,265.29,0.1165
+Mexico,2024,Meat,175.46,0.2913
+Mexico,2024,Seafood,207.6,0.5433
+Mexico,2024,Bakery,232.27,0.0833
+Mexico,2024,Prepared Meals,147.18,0.1344
+Indonesia,2015,Fruits,441.79,0.1219
+Indonesia,2015,Vegetables,419.62,0.0836
+Indonesia,2015,Cereals,322.51,0.0458
+Indonesia,2015,Dairy,328.48,0.1304
+Indonesia,2015,Meat,237.59,0.3451
+Indonesia,2015,Seafood,196.76,0.4272
+Indonesia,2015,Bakery,260.29,0.0888
+Indonesia,2015,Prepared Meals,222.95,0.158
+Indonesia,2016,Fruits,488.7,0.1199
+Indonesia,2016,Vegetables,455.44,0.1004
+Indonesia,2016,Cereals,308.82,0.0519
+Indonesia,2016,Dairy,298.33,0.1242
+Indonesia,2016,Meat,268.59,0.4506
+Indonesia,2016,Seafood,213.04,0.4406
+Indonesia,2016,Bakery,187.86,0.0567
+Indonesia,2016,Prepared Meals,173.73,0.1396
+Indonesia,2017,Fruits,461.24,0.1215
+Indonesia,2017,Vegetables,416.5,0.0729
+Indonesia,2017,Cereals,415.6,0.0543
+Indonesia,2017,Dairy,253.52,0.0866
+Indonesia,2017,Meat,301.56,0.4846
+Indonesia,2017,Seafood,192.03,0.3606
+Indonesia,2017,Bakery,215.7,0.07
+Indonesia,2017,Prepared Meals,217.17,0.1475
+Indonesia,2018,Fruits,403.08,0.0886
+Indonesia,2018,Vegetables,548.02,0.1183
+Indonesia,2018,Cereals,349.95,0.0449
+Indonesia,2018,Dairy,257.36,0.1174
+Indonesia,2018,Meat,236.43,0.3833
+Indonesia,2018,Seafood,216.27,0.4172
+Indonesia,2018,Bakery,204.47,0.0544
+Indonesia,2018,Prepared Meals,215.48,0.1749
+Indonesia,2019,Fruits,494.94,0.1249
+Indonesia,2019,Vegetables,424.73,0.0969
+Indonesia,2019,Cereals,436.6,0.0614
+Indonesia,2019,Dairy,371.9,0.1533
+Indonesia,2019,Meat,268.57,0.4328
+Indonesia,2019,Seafood,233.94,0.4898
+Indonesia,2019,Bakery,199.19,0.0569
+Indonesia,2019,Prepared Meals,243.62,0.1676
+Indonesia,2020,Fruits,448.34,0.1098
+Indonesia,2020,Vegetables,512.28,0.1059
+Indonesia,2020,Cereals,463.53,0.0641
+Indonesia,2020,Dairy,267.31,0.0972
+Indonesia,2020,Meat,303.13,0.4746
+Indonesia,2020,Seafood,192.02,0.4204
+Indonesia,2020,Bakery,270.4,0.0896
+Indonesia,2020,Prepared Meals,245.19,0.1702
+Indonesia,2021,Fruits,525.66,0.1299
+Indonesia,2021,Vegetables,602.5,0.1288
+Indonesia,2021,Cereals,441.46,0.0693
+Indonesia,2021,Dairy,276.97,0.1123
+Indonesia,2021,Meat,316.37,0.5368
+Indonesia,2021,Seafood,173.26,0.3117
+Indonesia,2021,Bakery,203.37,0.0651
+Indonesia,2021,Prepared Meals,238.95,0.1638
+Indonesia,2022,Fruits,482.63,0.133
+Indonesia,2022,Vegetables,584.82,0.1184
+Indonesia,2022,Cereals,415.75,0.0625
+Indonesia,2022,Dairy,295.01,0.1203
+Indonesia,2022,Meat,287.71,0.4799
+Indonesia,2022,Seafood,225.67,0.4867
+Indonesia,2022,Bakery,208.01,0.0617
+Indonesia,2022,Prepared Meals,172.0,0.1192
+Indonesia,2023,Fruits,530.02,0.1521
+Indonesia,2023,Vegetables,453.42,0.088
+Indonesia,2023,Cereals,453.61,0.062
+Indonesia,2023,Dairy,331.14,0.1417
+Indonesia,2023,Meat,282.53,0.3841
+Indonesia,2023,Seafood,203.51,0.4417
+Indonesia,2023,Bakery,248.27,0.0634
+Indonesia,2023,Prepared Meals,238.55,0.154
+Indonesia,2024,Fruits,538.71,0.1227
+Indonesia,2024,Vegetables,644.86,0.1239
+Indonesia,2024,Cereals,380.45,0.0511
+Indonesia,2024,Dairy,301.57,0.1343
+Indonesia,2024,Meat,326.6,0.4705
+Indonesia,2024,Seafood,213.52,0.4555
+Indonesia,2024,Bakery,283.14,0.0873
+Indonesia,2024,Prepared Meals,208.54,0.1523
+Nigeria,2015,Fruits,349.35,0.0595
+Nigeria,2015,Vegetables,377.22,0.0577
+Nigeria,2015,Cereals,301.77,0.0318
+Nigeria,2015,Dairy,223.62,0.0712
+Nigeria,2015,Meat,190.25,0.1985
+Nigeria,2015,Seafood,148.61,0.2422
+Nigeria,2015,Bakery,165.93,0.0411
+Nigeria,2015,Prepared Meals,154.16,0.101
+Nigeria,2016,Fruits,297.11,0.0652
+Nigeria,2016,Vegetables,363.35,0.0508
+Nigeria,2016,Cereals,224.55,0.0256
+Nigeria,2016,Dairy,243.02,0.0826
+Nigeria,2016,Meat,202.79,0.2446
+Nigeria,2016,Seafood,141.96,0.2031
+Nigeria,2016,Bakery,152.38,0.0358
+Nigeria,2016,Prepared Meals,121.51,0.0668
+Nigeria,2017,Fruits,343.46,0.0735
+Nigeria,2017,Vegetables,440.4,0.0796
+Nigeria,2017,Cereals,291.1,0.0341
+Nigeria,2017,Dairy,232.32,0.0807
+Nigeria,2017,Meat,155.57,0.1816
+Nigeria,2017,Seafood,166.84,0.2576
+Nigeria,2017,Bakery,169.99,0.0419
+Nigeria,2017,Prepared Meals,128.34,0.0738
+Nigeria,2018,Fruits,311.63,0.0535
+Nigeria,2018,Vegetables,300.23,0.0528
+Nigeria,2018,Cereals,252.86,0.0305
+Nigeria,2018,Dairy,204.57,0.0741
+Nigeria,2018,Meat,167.55,0.1968
+Nigeria,2018,Seafood,170.43,0.3007
+Nigeria,2018,Bakery,145.91,0.0382
+Nigeria,2018,Prepared Meals,145.84,0.0871
+Nigeria,2019,Fruits,287.56,0.0503
+Nigeria,2019,Vegetables,408.54,0.0653
+Nigeria,2019,Cereals,273.71,0.0351
+Nigeria,2019,Dairy,248.5,0.0714
+Nigeria,2019,Meat,195.45,0.2089
+Nigeria,2019,Seafood,164.82,0.2761
+Nigeria,2019,Bakery,199.25,0.0416
+Nigeria,2019,Prepared Meals,123.23,0.0691
+Nigeria,2020,Fruits,307.77,0.0569
+Nigeria,2020,Vegetables,439.43,0.065
+Nigeria,2020,Cereals,257.64,0.0333
+Nigeria,2020,Dairy,222.24,0.077
+Nigeria,2020,Meat,156.14,0.1867
+Nigeria,2020,Seafood,122.99,0.171
+Nigeria,2020,Bakery,197.75,0.0423
+Nigeria,2020,Prepared Meals,153.16,0.0894
+Nigeria,2021,Fruits,322.47,0.0722
+Nigeria,2021,Vegetables,308.61,0.0518
+Nigeria,2021,Cereals,339.25,0.0414
+Nigeria,2021,Dairy,268.97,0.0745
+Nigeria,2021,Meat,184.6,0.2056
+Nigeria,2021,Seafood,166.73,0.3053
+Nigeria,2021,Bakery,155.0,0.0389
+Nigeria,2021,Prepared Meals,134.21,0.0821
+Nigeria,2022,Fruits,341.68,0.078
+Nigeria,2022,Vegetables,401.92,0.0614
+Nigeria,2022,Cereals,244.3,0.0262
+Nigeria,2022,Dairy,205.73,0.0609
+Nigeria,2022,Meat,219.61,0.2684
+Nigeria,2022,Seafood,155.52,0.2201
+Nigeria,2022,Bakery,198.31,0.0508
+Nigeria,2022,Prepared Meals,127.43,0.0812
+Nigeria,2023,Fruits,356.01,0.0623
+Nigeria,2023,Vegetables,382.31,0.0609
+Nigeria,2023,Cereals,252.62,0.0344
+Nigeria,2023,Dairy,265.94,0.0894
+Nigeria,2023,Meat,191.47,0.2237
+Nigeria,2023,Seafood,164.91,0.2675
+Nigeria,2023,Bakery,144.33,0.0348
+Nigeria,2023,Prepared Meals,174.58,0.1035
+Nigeria,2024,Fruits,289.87,0.063
+Nigeria,2024,Vegetables,345.53,0.0513
+Nigeria,2024,Cereals,254.83,0.029
+Nigeria,2024,Dairy,259.62,0.0836
+Nigeria,2024,Meat,173.04,0.2312
+Nigeria,2024,Seafood,180.79,0.3214
+Nigeria,2024,Bakery,158.13,0.0374
+Nigeria,2024,Prepared Meals,187.41,0.1216
+Russia,2015,Fruits,321.1,0.0977
+Russia,2015,Vegetables,433.65,0.1363
+Russia,2015,Cereals,335.11,0.0703
+Russia,2015,Dairy,222.34,0.1304
+Russia,2015,Meat,248.35,0.5028
+Russia,2015,Seafood,195.4,0.6234
+Russia,2015,Bakery,174.54,0.0738
+Russia,2015,Prepared Meals,161.01,0.1839
+Russia,2016,Fruits,412.37,0.1502
+Russia,2016,Vegetables,497.36,0.1349
+Russia,2016,Cereals,388.64,0.0824
+Russia,2016,Dairy,230.16,0.1365
+Russia,2016,Meat,248.27,0.4927
+Russia,2016,Seafood,203.16,0.6381
+Russia,2016,Bakery,182.13,0.0876
+Russia,2016,Prepared Meals,152.21,0.1455
+Russia,2017,Fruits,352.9,0.1381
+Russia,2017,Vegetables,476.5,0.1195
+Russia,2017,Cereals,328.57,0.0714
+Russia,2017,Dairy,224.41,0.1401
+Russia,2017,Meat,251.65,0.5293
+Russia,2017,Seafood,213.06,0.5819
+Russia,2017,Bakery,241.07,0.1063
+Russia,2017,Prepared Meals,189.19,0.1787
+Russia,2018,Fruits,470.19,0.161
+Russia,2018,Vegetables,391.97,0.0937
+Russia,2018,Cereals,348.02,0.0737
+Russia,2018,Dairy,295.78,0.185
+Russia,2018,Meat,188.48,0.4233
+Russia,2018,Seafood,158.61,0.4918
+Russia,2018,Bakery,229.97,0.0978
+Russia,2018,Prepared Meals,196.53,0.1949
+Russia,2019,Fruits,407.09,0.1562
+Russia,2019,Vegetables,450.14,0.1207
+Russia,2019,Cereals,342.41,0.079
+Russia,2019,Dairy,256.46,0.1296
+Russia,2019,Meat,248.2,0.5722
+Russia,2019,Seafood,153.8,0.397
+Russia,2019,Bakery,176.43,0.0707
+Russia,2019,Prepared Meals,179.4,0.2024
+Russia,2020,Fruits,440.94,0.1599
+Russia,2020,Vegetables,434.72,0.1342
+Russia,2020,Cereals,342.52,0.0823
+Russia,2020,Dairy,292.07,0.1452
+Russia,2020,Meat,247.28,0.492
+Russia,2020,Seafood,198.57,0.4842
+Russia,2020,Bakery,180.86,0.0841
+Russia,2020,Prepared Meals,164.63,0.1903
+Russia,2021,Fruits,382.7,0.1397
+Russia,2021,Vegetables,502.62,0.1413
+Russia,2021,Cereals,322.56,0.0619
+Russia,2021,Dairy,227.59,0.12
+Russia,2021,Meat,247.49,0.5881
+Russia,2021,Seafood,214.26,0.6478
+Russia,2021,Bakery,234.1,0.1032
+Russia,2021,Prepared Meals,168.67,0.1987
+Russia,2022,Fruits,452.66,0.1613
+Russia,2022,Vegetables,397.54,0.1095
+Russia,2022,Cereals,347.5,0.081
+Russia,2022,Dairy,287.75,0.1554
+Russia,2022,Meat,280.3,0.5199
+Russia,2022,Seafood,182.49,0.4408
+Russia,2022,Bakery,232.19,0.1098
+Russia,2022,Prepared Meals,171.75,0.1997
+Russia,2023,Fruits,392.13,0.1542
+Russia,2023,Vegetables,523.47,0.16
+Russia,2023,Cereals,287.69,0.0688
+Russia,2023,Dairy,310.97,0.1639
+Russia,2023,Meat,268.91,0.5277
+Russia,2023,Seafood,218.42,0.5405
+Russia,2023,Bakery,231.26,0.0983
+Russia,2023,Prepared Meals,159.4,0.1544
+Russia,2024,Fruits,347.45,0.1205
+Russia,2024,Vegetables,441.47,0.1273
+Russia,2024,Cereals,330.53,0.0652
+Russia,2024,Dairy,315.75,0.1529
+Russia,2024,Meat,278.45,0.6465
+Russia,2024,Seafood,204.72,0.5892
+Russia,2024,Bakery,249.69,0.095
+Russia,2024,Prepared Meals,159.53,0.1544
+South Africa,2015,Fruits,201.21,0.0519
+South Africa,2015,Vegetables,206.62,0.057
+South Africa,2015,Cereals,171.34,0.031
+South Africa,2015,Dairy,99.05,0.0523
+South Africa,2015,Meat,103.96,0.1655
+South Africa,2015,Seafood,67.0,0.1806
+South Africa,2015,Bakery,96.09,0.038
+South Africa,2015,Prepared Meals,92.13,0.0847
+South Africa,2016,Fruits,183.07,0.0538
+South Africa,2016,Vegetables,187.21,0.044
+South Africa,2016,Cereals,168.1,0.0312
+South Africa,2016,Dairy,140.23,0.0662
+South Africa,2016,Meat,105.33,0.1971
+South Africa,2016,Seafood,83.76,0.2133
+South Africa,2016,Bakery,81.35,0.0294
+South Africa,2016,Prepared Meals,68.01,0.0591
+South Africa,2017,Fruits,182.69,0.0573
+South Africa,2017,Vegetables,240.76,0.0595
+South Africa,2017,Cereals,167.91,0.0303
+South Africa,2017,Dairy,128.97,0.0539
+South Africa,2017,Meat,91.98,0.1587
+South Africa,2017,Seafood,80.7,0.1673
+South Africa,2017,Bakery,78.58,0.0264
+South Africa,2017,Prepared Meals,96.99,0.0829
+South Africa,2018,Fruits,184.07,0.0502
+South Africa,2018,Vegetables,215.13,0.0482
+South Africa,2018,Cereals,136.39,0.0247
+South Africa,2018,Dairy,99.15,0.0406
+South Africa,2018,Meat,91.43,0.1417
+South Africa,2018,Seafood,69.48,0.1587
+South Africa,2018,Bakery,103.92,0.0382
+South Africa,2018,Prepared Meals,82.82,0.0699
+South Africa,2019,Fruits,219.53,0.0638
+South Africa,2019,Vegetables,173.65,0.0431
+South Africa,2019,Cereals,131.9,0.0226
+South Africa,2019,Dairy,125.17,0.0668
+South Africa,2019,Meat,103.73,0.198
+South Africa,2019,Seafood,99.6,0.2126
+South Africa,2019,Bakery,85.17,0.0297
+South Africa,2019,Prepared Meals,80.6,0.0706
+South Africa,2020,Fruits,219.82,0.0702
+South Africa,2020,Vegetables,219.06,0.0496
+South Africa,2020,Cereals,177.9,0.0364
+South Africa,2020,Dairy,142.19,0.058
+South Africa,2020,Meat,110.73,0.1725
+South Africa,2020,Seafood,75.86,0.158
+South Africa,2020,Bakery,98.42,0.0374
+South Africa,2020,Prepared Meals,71.05,0.0617
+South Africa,2021,Fruits,187.46,0.054
+South Africa,2021,Vegetables,179.86,0.0421
+South Africa,2021,Cereals,174.97,0.0274
+South Africa,2021,Dairy,105.84,0.0486
+South Africa,2021,Meat,124.73,0.2359
+South Africa,2021,Seafood,90.86,0.209
+South Africa,2021,Bakery,98.97,0.0304
+South Africa,2021,Prepared Meals,89.42,0.0905
+South Africa,2022,Fruits,201.27,0.0672
+South Africa,2022,Vegetables,233.17,0.0496
+South Africa,2022,Cereals,186.34,0.0292
+South Africa,2022,Dairy,130.14,0.0558
+South Africa,2022,Meat,86.1,0.1514
+South Africa,2022,Seafood,78.58,0.1878
+South Africa,2022,Bakery,99.27,0.0308
+South Africa,2022,Prepared Meals,72.69,0.0666
+South Africa,2023,Fruits,182.2,0.0584
+South Africa,2023,Vegetables,229.16,0.0607
+South Africa,2023,Cereals,174.47,0.0307
+South Africa,2023,Dairy,138.57,0.062
+South Africa,2023,Meat,99.63,0.1949
+South Africa,2023,Seafood,84.55,0.2211
+South Africa,2023,Bakery,109.74,0.0437
+South Africa,2023,Prepared Meals,100.8,0.0888
+South Africa,2024,Fruits,181.98,0.0559
+South Africa,2024,Vegetables,206.77,0.0511
+South Africa,2024,Cereals,176.95,0.0337
+South Africa,2024,Dairy,124.24,0.0537
+South Africa,2024,Meat,105.97,0.1703
+South Africa,2024,Seafood,100.81,0.2307
+South Africa,2024,Bakery,84.54,0.0261
+South Africa,2024,Prepared Meals,92.29,0.0865
+Argentina,2015,Fruits,185.38,0.0485
+Argentina,2015,Vegetables,212.05,0.048
+Argentina,2015,Cereals,176.69,0.0328
+Argentina,2015,Dairy,124.85,0.0549
+Argentina,2015,Meat,131.47,0.2334
+Argentina,2015,Seafood,94.63,0.2026
+Argentina,2015,Bakery,98.43,0.0304
+Argentina,2015,Prepared Meals,88.19,0.0904
+Argentina,2016,Fruits,190.72,0.0493
+Argentina,2016,Vegetables,180.51,0.0419
+Argentina,2016,Cereals,143.99,0.0222
+Argentina,2016,Dairy,146.98,0.0697
+Argentina,2016,Meat,101.73,0.2051
+Argentina,2016,Seafood,75.23,0.2053
+Argentina,2016,Bakery,92.55,0.0372
+Argentina,2016,Prepared Meals,92.54,0.0914
+Argentina,2017,Fruits,241.06,0.0677
+Argentina,2017,Vegetables,265.79,0.0617
+Argentina,2017,Cereals,160.59,0.0275
+Argentina,2017,Dairy,136.87,0.0589
+Argentina,2017,Meat,114.61,0.2089
+Argentina,2017,Seafood,99.16,0.2618
+Argentina,2017,Bakery,98.57,0.0334
+Argentina,2017,Prepared Meals,81.12,0.0663
+Argentina,2018,Fruits,167.85,0.048
+Argentina,2018,Vegetables,205.78,0.0563
+Argentina,2018,Cereals,173.87,0.0299
+Argentina,2018,Dairy,140.34,0.0601
+Argentina,2018,Meat,110.76,0.2069
+Argentina,2018,Seafood,90.24,0.2102
+Argentina,2018,Bakery,122.11,0.049
+Argentina,2018,Prepared Meals,95.11,0.0874
+Argentina,2019,Fruits,215.86,0.059
+Argentina,2019,Vegetables,219.2,0.0453
+Argentina,2019,Cereals,169.92,0.031
+Argentina,2019,Dairy,122.33,0.0669
+Argentina,2019,Meat,133.14,0.2556
+Argentina,2019,Seafood,92.74,0.2473
+Argentina,2019,Bakery,87.75,0.0343
+Argentina,2019,Prepared Meals,77.79,0.0762
+Argentina,2020,Fruits,189.25,0.0632
+Argentina,2020,Vegetables,272.03,0.0584
+Argentina,2020,Cereals,170.66,0.0352
+Argentina,2020,Dairy,137.68,0.0733
+Argentina,2020,Meat,119.6,0.2072
+Argentina,2020,Seafood,84.48,0.1847
+Argentina,2020,Bakery,114.84,0.0399
+Argentina,2020,Prepared Meals,92.82,0.0833
+Argentina,2021,Fruits,216.37,0.072
+Argentina,2021,Vegetables,278.04,0.0649
+Argentina,2021,Cereals,197.81,0.0384
+Argentina,2021,Dairy,144.04,0.0786
+Argentina,2021,Meat,102.63,0.1631
+Argentina,2021,Seafood,106.49,0.2509
+Argentina,2021,Bakery,119.5,0.0481
+Argentina,2021,Prepared Meals,76.95,0.0772
+Argentina,2022,Fruits,207.48,0.0624
+Argentina,2022,Vegetables,247.32,0.0669
+Argentina,2022,Cereals,142.59,0.0255
+Argentina,2022,Dairy,151.85,0.0778
+Argentina,2022,Meat,126.76,0.2032
+Argentina,2022,Seafood,86.6,0.199
+Argentina,2022,Bakery,118.83,0.0399
+Argentina,2022,Prepared Meals,83.26,0.0852
+Argentina,2023,Fruits,171.83,0.0592
+Argentina,2023,Vegetables,254.41,0.0671
+Argentina,2023,Cereals,163.56,0.0252
+Argentina,2023,Dairy,156.12,0.0825
+Argentina,2023,Meat,130.23,0.2093
+Argentina,2023,Seafood,104.67,0.2715
+Argentina,2023,Bakery,113.7,0.0442
+Argentina,2023,Prepared Meals,108.19,0.1007
+Argentina,2024,Fruits,180.31,0.0539
+Argentina,2024,Vegetables,199.29,0.0465
+Argentina,2024,Cereals,173.17,0.0271
+Argentina,2024,Dairy,135.18,0.0573
+Argentina,2024,Meat,134.68,0.275
+Argentina,2024,Seafood,79.51,0.2169
+Argentina,2024,Bakery,108.88,0.0368
+Argentina,2024,Prepared Meals,79.69,0.0717
+Italy,2015,Fruits,321.93,0.2223
+Italy,2015,Vegetables,262.43,0.119
+Italy,2015,Cereals,230.68,0.0844
+Italy,2015,Dairy,171.45,0.1666
+Italy,2015,Meat,179.42,0.7899
+Italy,2015,Seafood,123.14,0.7183
+Italy,2015,Bakery,133.72,0.1036
+Italy,2015,Prepared Meals,113.97,0.2316
+Italy,2016,Fruits,346.61,0.2323
+Italy,2016,Vegetables,304.82,0.1655
+Italy,2016,Cereals,205.84,0.0896
+Italy,2016,Dairy,194.16,0.1989
+Italy,2016,Meat,167.15,0.6763
+Italy,2016,Seafood,107.14,0.5876
+Italy,2016,Bakery,130.43,0.1083
+Italy,2016,Prepared Meals,145.96,0.3106
+Italy,2017,Fruits,299.93,0.1961
+Italy,2017,Vegetables,279.77,0.1575
+Italy,2017,Cereals,222.42,0.0867
+Italy,2017,Dairy,178.94,0.1657
+Italy,2017,Meat,171.66,0.58
+Italy,2017,Seafood,143.55,0.7056
+Italy,2017,Bakery,117.51,0.092
+Italy,2017,Prepared Meals,106.89,0.1944
+Italy,2018,Fruits,321.2,0.1814
+Italy,2018,Vegetables,374.34,0.1657
+Italy,2018,Cereals,222.17,0.0929
+Italy,2018,Dairy,183.23,0.1678
+Italy,2018,Meat,155.59,0.565
+Italy,2018,Seafood,149.91,0.7359
+Italy,2018,Bakery,165.46,0.1442
+Italy,2018,Prepared Meals,128.35,0.2811
+Italy,2019,Fruits,284.82,0.2109
+Italy,2019,Vegetables,278.13,0.1527
+Italy,2019,Cereals,248.98,0.0938
+Italy,2019,Dairy,210.28,0.2321
+Italy,2019,Meat,133.41,0.4683
+Italy,2019,Seafood,144.46,0.7887
+Italy,2019,Bakery,177.68,0.1494
+Italy,2019,Prepared Meals,157.12,0.325
+Italy,2020,Fruits,277.97,0.1593
+Italy,2020,Vegetables,373.88,0.2028
+Italy,2020,Cereals,206.46,0.0771
+Italy,2020,Dairy,238.44,0.248
+Italy,2020,Meat,163.48,0.6295
+Italy,2020,Seafood,118.75,0.5932
+Italy,2020,Bakery,143.33,0.0968
+Italy,2020,Prepared Meals,148.78,0.2829
+Italy,2021,Fruits,344.62,0.2475
+Italy,2021,Vegetables,300.12,0.1634
+Italy,2021,Cereals,251.58,0.1093
+Italy,2021,Dairy,180.38,0.1976
+Italy,2021,Meat,176.91,0.6476
+Italy,2021,Seafood,115.96,0.6304
+Italy,2021,Bakery,167.21,0.1232
+Italy,2021,Prepared Meals,143.54,0.2711
+Italy,2022,Fruits,334.44,0.1978
+Italy,2022,Vegetables,395.84,0.1927
+Italy,2022,Cereals,243.22,0.0823
+Italy,2022,Dairy,173.52,0.1813
+Italy,2022,Meat,155.28,0.6666
+Italy,2022,Seafood,110.37,0.5531
+Italy,2022,Bakery,144.06,0.0962
+Italy,2022,Prepared Meals,116.38,0.2211
+Italy,2023,Fruits,310.15,0.1958
+Italy,2023,Vegetables,349.88,0.1871
+Italy,2023,Cereals,208.39,0.0804
+Italy,2023,Dairy,245.8,0.2571
+Italy,2023,Meat,185.07,0.681
+Italy,2023,Seafood,153.39,0.8629
+Italy,2023,Bakery,156.84,0.1398
+Italy,2023,Prepared Meals,117.53,0.196
+Italy,2024,Fruits,347.84,0.2469
+Italy,2024,Vegetables,295.81,0.143
+Italy,2024,Cereals,211.12,0.0772
+Italy,2024,Dairy,232.15,0.2427
+Italy,2024,Meat,163.8,0.6143
+Italy,2024,Seafood,111.69,0.5459
+Italy,2024,Bakery,166.16,0.148
+Italy,2024,Prepared Meals,158.89,0.2656
+Spain,2015,Fruits,292.17,0.1743
+Spain,2015,Vegetables,311.4,0.1353
+Spain,2015,Cereals,201.43,0.0625
+Spain,2015,Dairy,138.81,0.1122
+Spain,2015,Meat,125.81,0.4132
+Spain,2015,Seafood,123.09,0.5373
+Spain,2015,Bakery,103.72,0.0779
+Spain,2015,Prepared Meals,131.83,0.2361
+Spain,2016,Fruits,304.54,0.1697
+Spain,2016,Vegetables,335.15,0.1287
+Spain,2016,Cereals,200.7,0.0608
+Spain,2016,Dairy,149.04,0.117
+Spain,2016,Meat,148.32,0.5308
+Spain,2016,Seafood,116.66,0.459
+Spain,2016,Bakery,143.1,0.0983
+Spain,2016,Prepared Meals,108.06,0.1876
+Spain,2017,Fruits,232.35,0.1219
+Spain,2017,Vegetables,333.29,0.1374
+Spain,2017,Cereals,211.63,0.078
+Spain,2017,Dairy,185.6,0.1419
+Spain,2017,Meat,122.65,0.345
+Spain,2017,Seafood,120.22,0.5207
+Spain,2017,Bakery,109.72,0.0824
+Spain,2017,Prepared Meals,115.6,0.176
+Spain,2018,Fruits,259.62,0.1505
+Spain,2018,Vegetables,239.51,0.0983
+Spain,2018,Cereals,242.86,0.0792
+Spain,2018,Dairy,176.26,0.152
+Spain,2018,Meat,117.89,0.35
+Spain,2018,Seafood,112.85,0.4532
+Spain,2018,Bakery,106.42,0.0775
+Spain,2018,Prepared Meals,137.56,0.2469
+Spain,2019,Fruits,299.17,0.1518
+Spain,2019,Vegetables,344.85,0.1379
+Spain,2019,Cereals,257.84,0.0977
+Spain,2019,Dairy,189.52,0.1908
+Spain,2019,Meat,149.65,0.4582
+Spain,2019,Seafood,113.54,0.5136
+Spain,2019,Bakery,108.66,0.0743
+Spain,2019,Prepared Meals,138.9,0.2079
+Spain,2020,Fruits,295.57,0.1825
+Spain,2020,Vegetables,346.18,0.1733
+Spain,2020,Cereals,222.39,0.0839
+Spain,2020,Dairy,194.56,0.1538
+Spain,2020,Meat,145.64,0.5121
+Spain,2020,Seafood,105.71,0.4848
+Spain,2020,Bakery,141.12,0.0837
+Spain,2020,Prepared Meals,120.66,0.2153
+Spain,2021,Fruits,267.0,0.1254
+Spain,2021,Vegetables,238.51,0.1004
+Spain,2021,Cereals,260.55,0.079
+Spain,2021,Dairy,187.65,0.1514
+Spain,2021,Meat,137.81,0.5023
+Spain,2021,Seafood,129.59,0.501
+Spain,2021,Bakery,129.75,0.0735
+Spain,2021,Prepared Meals,117.81,0.2039
+Spain,2022,Fruits,228.49,0.1177
+Spain,2022,Vegetables,287.36,0.1424
+Spain,2022,Cereals,269.03,0.0767
+Spain,2022,Dairy,198.53,0.168
+Spain,2022,Meat,143.36,0.5092
+Spain,2022,Seafood,139.9,0.6988
+Spain,2022,Bakery,138.98,0.0878
+Spain,2022,Prepared Meals,133.62,0.204
+Spain,2023,Fruits,279.14,0.147
+Spain,2023,Vegetables,321.35,0.1304
+Spain,2023,Cereals,198.82,0.0738
+Spain,2023,Dairy,152.54,0.1345
+Spain,2023,Meat,134.32,0.3819
+Spain,2023,Seafood,98.51,0.3912
+Spain,2023,Bakery,156.04,0.0963
+Spain,2023,Prepared Meals,142.76,0.2413
+Spain,2024,Fruits,267.72,0.1508
+Spain,2024,Vegetables,307.24,0.1457
+Spain,2024,Cereals,208.99,0.0659
+Spain,2024,Dairy,211.99,0.2115
+Spain,2024,Meat,176.56,0.5686
+Spain,2024,Seafood,135.77,0.5932
+Spain,2024,Bakery,137.2,0.0825
+Spain,2024,Prepared Meals,126.53,0.1891
+South Korea,2015,Fruits,218.23,0.1449
+South Korea,2015,Vegetables,229.54,0.096
+South Korea,2015,Cereals,161.38,0.0658
+South Korea,2015,Dairy,156.43,0.1461
+South Korea,2015,Meat,146.17,0.5792
+South Korea,2015,Seafood,97.02,0.4927
+South Korea,2015,Bakery,129.69,0.0977
+South Korea,2015,Prepared Meals,89.51,0.1793
+South Korea,2016,Fruits,240.04,0.1346
+South Korea,2016,Vegetables,254.75,0.1053
+South Korea,2016,Cereals,167.63,0.0652
+South Korea,2016,Dairy,126.05,0.118
+South Korea,2016,Meat,132.48,0.4132
+South Korea,2016,Seafood,124.92,0.5503
+South Korea,2016,Bakery,108.91,0.0738
+South Korea,2016,Prepared Meals,93.71,0.1435
+South Korea,2017,Fruits,260.58,0.1782
+South Korea,2017,Vegetables,235.95,0.1188
+South Korea,2017,Cereals,218.15,0.0867
+South Korea,2017,Dairy,154.2,0.1393
+South Korea,2017,Meat,123.33,0.4723
+South Korea,2017,Seafood,119.52,0.5189
+South Korea,2017,Bakery,113.18,0.0913
+South Korea,2017,Prepared Meals,119.09,0.2456
+South Korea,2018,Fruits,265.53,0.1542
+South Korea,2018,Vegetables,277.51,0.1396
+South Korea,2018,Cereals,166.98,0.0609
+South Korea,2018,Dairy,174.13,0.1505
+South Korea,2018,Meat,148.93,0.5496
+South Korea,2018,Seafood,126.5,0.5238
+South Korea,2018,Bakery,109.2,0.081
+South Korea,2018,Prepared Meals,98.4,0.1885
+South Korea,2019,Fruits,268.57,0.1419
+South Korea,2019,Vegetables,271.9,0.1309
+South Korea,2019,Cereals,192.2,0.0782
+South Korea,2019,Dairy,183.49,0.1866
+South Korea,2019,Meat,146.79,0.5224
+South Korea,2019,Seafood,126.37,0.642
+South Korea,2019,Bakery,132.82,0.106
+South Korea,2019,Prepared Meals,98.39,0.1934
+South Korea,2020,Fruits,215.75,0.1234
+South Korea,2020,Vegetables,255.05,0.14
+South Korea,2020,Cereals,233.95,0.0893
+South Korea,2020,Dairy,178.68,0.1747
+South Korea,2020,Meat,160.91,0.5786
+South Korea,2020,Seafood,103.98,0.4487
+South Korea,2020,Bakery,136.91,0.1055
+South Korea,2020,Prepared Meals,104.15,0.1608
+South Korea,2021,Fruits,281.67,0.1442
+South Korea,2021,Vegetables,298.06,0.1633
+South Korea,2021,Cereals,201.55,0.0668
+South Korea,2021,Dairy,178.91,0.1881
+South Korea,2021,Meat,140.36,0.5761
+South Korea,2021,Seafood,90.47,0.4349
+South Korea,2021,Bakery,134.86,0.1077
+South Korea,2021,Prepared Meals,96.1,0.1885
+South Korea,2022,Fruits,255.66,0.1486
+South Korea,2022,Vegetables,237.22,0.1263
+South Korea,2022,Cereals,180.05,0.0611
+South Korea,2022,Dairy,152.9,0.1631
+South Korea,2022,Meat,148.71,0.583
+South Korea,2022,Seafood,100.17,0.4988
+South Korea,2022,Bakery,128.78,0.102
+South Korea,2022,Prepared Meals,129.36,0.1988
+South Korea,2023,Fruits,270.31,0.1404
+South Korea,2023,Vegetables,286.29,0.1287
+South Korea,2023,Cereals,194.32,0.0669
+South Korea,2023,Dairy,176.65,0.1611
+South Korea,2023,Meat,153.47,0.5367
+South Korea,2023,Seafood,92.93,0.484
+South Korea,2023,Bakery,115.53,0.0815
+South Korea,2023,Prepared Meals,120.65,0.2063
+South Korea,2024,Fruits,209.82,0.1211
+South Korea,2024,Vegetables,333.78,0.167
+South Korea,2024,Cereals,227.13,0.085
+South Korea,2024,Dairy,149.57,0.1401
+South Korea,2024,Meat,155.92,0.4942
+South Korea,2024,Seafood,103.29,0.4625
+South Korea,2024,Bakery,124.06,0.1022
+South Korea,2024,Prepared Meals,93.75,0.1697
+Turkey,2015,Fruits,235.37,0.094
+Turkey,2015,Vegetables,253.6,0.069
+Turkey,2015,Cereals,246.41,0.0549
+Turkey,2015,Dairy,174.44,0.0932
+Turkey,2015,Meat,143.86,0.2807
+Turkey,2015,Seafood,105.86,0.2949
+Turkey,2015,Bakery,122.5,0.0482
+Turkey,2015,Prepared Meals,127.52,0.1527
+Turkey,2016,Fruits,284.0,0.0868
+Turkey,2016,Vegetables,251.56,0.08
+Turkey,2016,Cereals,208.82,0.0385
+Turkey,2016,Dairy,189.0,0.1098
+Turkey,2016,Meat,160.5,0.3135
+Turkey,2016,Seafood,97.69,0.3117
+Turkey,2016,Bakery,122.76,0.0543
+Turkey,2016,Prepared Meals,131.22,0.1423
+Turkey,2017,Fruits,254.79,0.0831
+Turkey,2017,Vegetables,317.95,0.0988
+Turkey,2017,Cereals,270.51,0.0501
+Turkey,2017,Dairy,158.25,0.1004
+Turkey,2017,Meat,167.48,0.3921
+Turkey,2017,Seafood,107.84,0.3099
+Turkey,2017,Bakery,148.78,0.0659
+Turkey,2017,Prepared Meals,117.9,0.1058
+Turkey,2018,Fruits,287.32,0.0931
+Turkey,2018,Vegetables,302.85,0.0964
+Turkey,2018,Cereals,222.39,0.0515
+Turkey,2018,Dairy,162.3,0.0956
+Turkey,2018,Meat,183.98,0.3402
+Turkey,2018,Seafood,99.29,0.2725
+Turkey,2018,Bakery,116.39,0.0525
+Turkey,2018,Prepared Meals,144.1,0.1483
+Turkey,2019,Fruits,253.7,0.087
+Turkey,2019,Vegetables,339.89,0.0812
+Turkey,2019,Cereals,242.37,0.0526
+Turkey,2019,Dairy,197.51,0.102
+Turkey,2019,Meat,169.36,0.3121
+Turkey,2019,Seafood,109.79,0.3422
+Turkey,2019,Bakery,153.81,0.0552
+Turkey,2019,Prepared Meals,112.24,0.1078
+Turkey,2020,Fruits,257.51,0.0833
+Turkey,2020,Vegetables,259.88,0.0719
+Turkey,2020,Cereals,258.24,0.056
+Turkey,2020,Dairy,202.07,0.0989
+Turkey,2020,Meat,185.94,0.4301
+Turkey,2020,Seafood,141.38,0.4342
+Turkey,2020,Bakery,166.28,0.0708
+Turkey,2020,Prepared Meals,110.89,0.1205
+Turkey,2021,Fruits,314.01,0.1177
+Turkey,2021,Vegetables,320.73,0.0782
+Turkey,2021,Cereals,226.2,0.0535
+Turkey,2021,Dairy,197.25,0.1117
+Turkey,2021,Meat,144.3,0.2911
+Turkey,2021,Seafood,147.32,0.4331
+Turkey,2021,Bakery,159.55,0.0661
+Turkey,2021,Prepared Meals,133.83,0.1299
+Turkey,2022,Fruits,312.64,0.107
+Turkey,2022,Vegetables,313.62,0.0917
+Turkey,2022,Cereals,282.76,0.0516
+Turkey,2022,Dairy,217.62,0.1143
+Turkey,2022,Meat,156.9,0.2822
+Turkey,2022,Seafood,118.18,0.3312
+Turkey,2022,Bakery,118.81,0.0498
+Turkey,2022,Prepared Meals,150.34,0.1392
+Turkey,2023,Fruits,322.44,0.1098
+Turkey,2023,Vegetables,344.11,0.0894
+Turkey,2023,Cereals,209.9,0.0396
+Turkey,2023,Dairy,161.0,0.0817
+Turkey,2023,Meat,172.64,0.4041
+Turkey,2023,Seafood,145.88,0.4312
+Turkey,2023,Bakery,123.08,0.0484
+Turkey,2023,Prepared Meals,119.74,0.1163
+Turkey,2024,Fruits,296.07,0.1047
+Turkey,2024,Vegetables,308.28,0.0825
+Turkey,2024,Cereals,277.48,0.0633
+Turkey,2024,Dairy,181.12,0.114
+Turkey,2024,Meat,193.11,0.3845
+Turkey,2024,Seafood,123.18,0.3455
+Turkey,2024,Bakery,173.11,0.0809
+Turkey,2024,Prepared Meals,110.01,0.1118
